@@ -65,3 +65,5 @@ This project is open for learning and portfolio purposes. Feel free to fork and 
 
 ---
 *Built as a data analytics portfolio project to demonstrate skills in data modeling, DAX, and dashboard design using Power BI.*
+
+## Author - Pratik Thombre
